@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "test_tree",
+      "enabled": false,
+      "type": "gltf",
+      "file": "assets/models/test_tree.glb",
+      "source_url": "",
+      "license": "",
+      "attribution": "",
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    }
+  ]
+}
