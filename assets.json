@@ -1,11 +1,12 @@
+
 {
   "version": 1,
   "assets": [
     {
       "id": "test_tree",
-      "enabled": false,
+      "enabled": true,
       "type": "gltf",
-      "file": "assets/models/test_tree.glb",
+      "file": "assets/models/low-poly-tree.glb",
       "source_url": "",
       "license": "",
       "attribution": "",
