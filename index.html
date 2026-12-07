@@ -126,7 +126,10 @@ import { loadAssetPack } from './scripts/asset-loader.js';
 
 const $=id=>document.getElementById(id);
 const scene=new THREE.Scene();
-scene.background=new THREE.Color(0x9bbac5);
+scene.background=new THREE.Color(0x9bbac5);loadAssetPack(scene, status => {
+  const loading = document.getElementById('loading');
+  if (loading) loading.textContent = status;
+});
 scene.fog=new THREE.FogExp2(0x9bbac5,.005);
 
 const camera=new THREE.PerspectiveCamera(70,innerWidth/innerHeight,.1,650);
